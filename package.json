@@ -1,0 +1,36 @@
+{
+  "name": "neuroquest-edge-app",
+  "version": "1.0.0",
+  "description": "NeuroQuest: The AI Challenge - A puzzle-adventure game that adapts to your learning style.",
+  "main": "src/app.ts",
+  "scripts": {
+    "start": "webpack serve --mode development",
+    "build": "webpack --mode production",
+    "test": "jest"
+  },
+  "keywords": [
+    "puzzle",
+    "adventure",
+    "game",
+    "react",
+    "typescript"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^17.0.2",
+    "react-dom": "^17.0.2",
+    "react-router-dom": "^5.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^4.4.3",
+    "webpack": "^5.51.1",
+    "webpack-cli": "^4.8.0",
+    "webpack-dev-server": "^3.11.2",
+    "jest": "^27.0.6",
+    "ts-jest": "^27.0.3",
+    "@types/react": "^17.0.2",
+    "@types/react-dom": "^17.0.2",
+    "@types/jest": "^27.0.1"
+  }
+}
